@@ -1,0 +1,6 @@
+{
+  "name": "PepTrack",
+  "description": "30-day medicine and symptom observation tracker for logging pre-dose feelings, daily adherence, and exporting doctor-ready reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
